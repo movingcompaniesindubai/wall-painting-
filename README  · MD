@@ -1,0 +1,16 @@
+# Wall Painting Dubai
+
+Luxury, animated, SEO-optimised landing page targeting the keyword **"Wall Painting Dubai"**.
+
+## Files
+- `index.html` – full page (1000+ words, headings H1–H3, FAQ, schema, animations)
+- `robots.txt` – allows all crawlers and points to the sitemap
+- `sitemap.xml` – sitemap for https://paintersofdubai.com/wall-painting-dubai/
+- `images/` – service photo(s) used on the page
+- `README.md` – this file
+
+## Notes
+- Theme: dark luxury with gold accents; scroll-reveal and shimmer animations.
+- Images: real photos (not AI). Service photo stored in `images/` folder – keep the folder next to index.html.
+- Anchor "Click Here" links to https://paintersofdubai.com/wall-painting-dubai/ only in the second paragraph.
+- No phone number or call button is included.
